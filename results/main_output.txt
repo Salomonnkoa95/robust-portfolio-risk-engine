@@ -1,0 +1,25 @@
+
+=== 1) Ingestion SQL (synthétique) ===
+6000 lignes insérées · matrice 1000 jours x 6 actifs
+Période : 2023-01-31 -> 2026-11-30
+
+=== 2) Estimation sur les 252 premiers jours ===
+Conditionnement : kappa(S) = 6.35  ->  kappa(Sigma_alpha) = 4.89
+Actif     Max-Sharpe       GMV
+AAPL           0.000     0.120
+JNJ            0.400     0.288
+JPM            0.000     0.071
+MSFT           0.200     0.308
+PG             0.400     0.050
+XOM            0.000     0.164
+
+=== 3) Backtest hors-échantillon (VaR gaussienne à 95 %) ===
+Jours testés : 748 · VaR moyenne prévue : 2.0610%
+VaR historique réalisée : 2.2046% · CVaR historique : 2.8000%
+
+=== 4) Test de Kupiec (proportion of failures) ===
+Dépassements observés : 44 / attendus : 37.4  (taux 5.88% pour alpha = 5%)
+LR_POF = 1.1632 · p-value = 0.2808
+Décision : on NE REJETTE PAS H0 au seuil de 5% -> fréquence de dépassements compatible avec 5%.
+
+Graphique sauvegardé : assets/var_backtest.png

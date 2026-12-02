@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+
+# Base SQLite régénérée par main.py
+data/
+
+# Généré par main.py (la version SVG est versionnée)
+assets/var_backtest.png
